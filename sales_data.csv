@@ -1,0 +1,11 @@
+Date,Product,Category,Units_Sold,Unit_Price,Region
+2024-01-05,Mouse,Electronics,10,500,North
+2024-01-07,Keyboard,Electronics,5,1200,South
+2024-01-10,Notebook,Stationery,50,40,East
+2024-01-12,Pen,Stationery,100,10,West
+2024-02-03,Monitor,Electronics,3,8000,North
+2024-02-15,Mouse,Electronics,15,500,South
+2024-02-20,Notebook,Stationery,80,40,East
+2024-03-01,Keyboard,Electronics,8,1200,West
+2024-03-05,Pen,Stationery,200,10,North
+2024-03-10,Monitor,Electronics,5,8000,South
